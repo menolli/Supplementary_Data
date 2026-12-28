@@ -1,0 +1,10 @@
+response_option,series,count,reported_proportion,reference_base,source_sheet,count_cell,proportion_cell
+Activity diagrams (SQ001),Retained main series,14,0.23,62,Models Used,B14,C14
+Communication diagrams (SQ002),Retained main series,5,0.08,62,Models Used,B15,C15
+Flowcharts (SQ003),Retained main series,32,0.52,62,Models Used,B16,C16
+Sequence diagrams (SQ004),Retained main series,11,0.18,62,Models Used,B17,C17
+State diagrams (SQ005),Retained main series,9,0.15,62,Models Used,B18,C18
+Formal specification languages (SQ006),Retained main series,7,0.11,62,Models Used,B19,C19
+Pseudocode and program design languages (PDLs) (SQ007),Retained main series,2,0.03,62,Models Used,B20,C20
+The company does not use any representation (SQ008),Retained main series,23,0.37,62,Models Used,B21,C21
+Other,Retained main series,5,0.08,62,Models Used,B22,C22

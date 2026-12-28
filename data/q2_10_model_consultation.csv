@@ -1,0 +1,13 @@
+response_option,series,count,reported_proportion,reference_base,source_sheet,count_cell,proportion_cell
+To create other models,Retained main series,35,0.5645161290322581,62,Models Consulted,B2,D2
+To generate source code,Retained main series,48,0.7741935483870968,62,Models Consulted,B3,D3
+To create screen interfaces,Retained main series,46,0.7419354838709677,62,Models Consulted,B4,D4
+To create database tables,Retained main series,46,0.7419354838709677,62,Models Consulted,B5,D5
+To create business rules,Retained main series,43,0.6935483870967742,62,Models Consulted,B6,D6
+To clarify requirements and understand the problem,Retained main series,46,0.7419354838709677,62,Models Consulted,B7,D7
+Questions about the environment and infrastructure,Retained main series,30,0.4838709677419355,62,Models Consulted,B8,D8
+Questions about software design,Retained main series,30,0.4838709677419355,62,Models Consulted,B9,D9
+Questions about project management,Retained main series,25,0.4032258064516129,62,Models Consulted,B10,D10
+Implementation questions,Retained main series,39,0.6290322580645161,62,Models Consulted,B11,D11
+Models are never consulted,Retained main series,3,0.04838709677419355,62,Models Consulted,B12,D12
+Other,Retained main series,1,0.016129032258064516,62,Models Consulted,B13,D13

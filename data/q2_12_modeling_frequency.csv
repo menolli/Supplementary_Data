@@ -1,0 +1,16 @@
+development_phase,frequency,count,reported_proportion,reference_base,count_cell,proportion_cell
+Requirements,Always,17,0.27419354838709675,62,B18,B19
+Requirements,In most cases,13,0.20967741935483872,62,C18,C19
+Requirements,Often,17,0.27419354838709675,62,D18,D19
+Requirements,Rarely,9,0.14516129032258066,62,E18,E19
+Requirements,Never,6,0.0967741935483871,62,F18,F19
+Design,Always,9,0.14516129032258066,62,B20,B21
+Design,In most cases,17,0.27419354838709675,62,C20,C21
+Design,Often,19,0.3064516129032258,62,D20,D21
+Design,Rarely,9,0.14516129032258066,62,E20,E21
+Design,Never,8,0.12903225806451613,62,F20,F21
+Construction,Always,4,0.06451612903225806,62,B22,B23
+Construction,In most cases,18,0.2903225806451613,62,C22,C23
+Construction,Often,19,0.3064516129032258,62,D22,D23
+Construction,Rarely,15,0.24193548387096775,62,E22,E23
+Construction,Never,6,0.0967741935483871,62,F22,F23

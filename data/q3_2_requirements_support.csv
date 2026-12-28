@@ -1,0 +1,15 @@
+artifact_code,dimension,no_opinion_count,rating_1_count,rating_2_count,rating_3_count,rating_4_count,rating_5_count,reported_artifact_label,reported_support_proportion,reported_moderate_proportion,reported_no_support_proportion,rating_count_cells,reported_group_cells
+US,Description,10,1,2,6,21,22,User Story,0.8269230769230769,0.11538461538461539,0.057692307692307696,B5:G5,G39:I39
+US,Understanding,10,4,6,7,18,17,User Story,0.6730769230769231,0.1346153846153846,0.19230769230769232,L5:Q5,C39:E39
+FM,Description,23,2,0,13,15,9,,,,,B6:G6,
+FM,Understanding,28,6,6,11,6,5,,,,,L6:Q6,
+AD,Description,21,2,6,11,13,9,,,,,B7:G7,
+AD,Understanding,23,4,4,9,13,9,,,,,L7:Q7,
+UCM,Description,11,0,0,15,19,17,Use Case Model,0.7058823529411765,0.29411764705882354,0,B8:G8,G40:I40
+UCM,Understanding,11,1,2,10,21,17,Use Case Model,0.7450980392156863,0.19607843137254902,0.058823529411764705,L8:Q8,C40:E40
+BPMN,Description,18,1,3,12,14,14,BPMN,0.6363636363636364,0.2727272727272727,0.09090909090909091,B9:G9,G41:I41
+BPMN,Understanding,22,1,3,12,12,12,BPMN,0.6,0.3,0.1,L9:Q9,C41:E41
+SMD,Description,36,2,0,13,9,2,,,,,B10:G10,
+SMD,Understanding,34,4,7,11,4,2,,,,,L10:Q10,
+KAOS,Description,51,2,0,2,7,0,,,,,B11:G11,
+KAOS,Understanding,49,2,0,2,7,2,,,,,L11:Q11,

@@ -1,0 +1,9 @@
+response_option,series,count,reported_proportion,reference_base,source_sheet,count_cell,proportion_cell
+Architecture description languages (ADLs): textual languages. (SQ001),Retained main series,11,0.18,62,Models Used,B26,C26
+Class diagrams (SQ002),Retained main series,23,0.37,62,Models Used,B27,C27
+Deployment diagrams (SQ003),Retained main series,11,0.18,62,Models Used,B28,C28
+Entity-relationship diagrams (SQ004),Retained main series,25,0.41,62,Models Used,B29,C29
+Interface description languages (IDLs): programming languages used to define interfaces. (SQ005),Retained main series,5,0.08,62,Models Used,B30,C30
+Structure charts (SQ006),Retained main series,7,0.11,62,Models Used,B31,C31
+The company does not use any representation (SQ007),Retained main series,21,0.34,62,Models Used,B32,C32
+Other,Retained main series,5,0.08,62,Models Used,B33,C33

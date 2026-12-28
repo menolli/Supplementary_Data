@@ -1,0 +1,67 @@
+output_artifact_count_label,input_artifact_count_label,output_artifact_proportion_label,input_artifact_proportion_label,record_type,count,reported_proportion,reference_base,count_cell,proportion_cell,note
+Class Diagram,User Story,Class Diagram,User Story,Source matrix cell,16,0.25806451612903225,62,B3,B13,
+Class Diagram,Formal Method,Class Diagram,Formal Method,Source matrix cell,5,0.08064516129032258,62,C3,C13,
+Class Diagram,Use Case Model,Class Diagram,Use Case Model,Source matrix cell,16,0.25806451612903225,62,D3,D13,
+Class Diagram,Class Diagram,Class Diagram,Class Diagram,Source matrix cell,13,0.20967741935483872,62,E3,E13,
+Class Diagram,Activity Diagram,Class Diagram,Activity Diagram,Source matrix cell,7,0.11290322580645161,62,F3,F13,
+Class Diagram,BPMN,Class Diagram,BPMN,Source matrix cell,7,0.11290322580645161,62,G3,G13,
+Class Diagram,State Machine Diagram,Class Diagram,State Machine Diagram,Source matrix cell,4,0.06451612903225806,62,H3,H13,
+Class Diagram,E-R Diagram,Class Diagram,E-R Diagram,Source matrix cell,11,0.1774193548387097,62,I3,I13,
+Class Diagram,KAOS,Class Diagram,KAOS,Source matrix cell,0,0,62,J3,J13,
+Class Diagram,Not generated,Class Diagram,Not generated,Non-generation category,21,0.3387096774193548,62,K3,K13,
+Class Diagram,Name,Class Diagram,Name,Unresolved category,11,0.1774193548387097,62,L3,L13,Original label Name; meaning not established.
+Deployment Diagram,User Story,Deployment Diagram,User Story,Source matrix cell,8,0.12903225806451613,62,B4,B14,
+Deployment Diagram,Formal Method,Deployment Diagram,Formal Method,Source matrix cell,3,0.04838709677419355,62,C4,C14,
+Deployment Diagram,Use Case Model,Deployment Diagram,Use Case Model,Source matrix cell,10,0.16129032258064516,62,D4,D14,
+Deployment Diagram,Class Diagram,Deployment Diagram,Class Diagram,Source matrix cell,8,0.12903225806451613,62,E4,E14,
+Deployment Diagram,Activity Diagram,Deployment Diagram,Activity Diagram,Source matrix cell,9,0.14516129032258066,62,F4,F14,
+Deployment Diagram,BPMN,Deployment Diagram,BPMN,Source matrix cell,0,0,62,G4,G14,
+Deployment Diagram,State Machine Diagram,Deployment Diagram,State Machine Diagram,Source matrix cell,9,0.14516129032258066,62,H4,H14,
+Deployment Diagram,E-R Diagram,Deployment Diagram,E-R Diagram,Source matrix cell,8,0.12903225806451613,62,I4,I14,
+Deployment Diagram,KAOS,Deployment Diagram,KAOS,Source matrix cell,0,0,62,J4,J14,
+Deployment Diagram,Not generated,Deployment Diagram,Not generated,Non-generation category,25,0.4032258064516129,62,K4,K14,
+Deployment Diagram,Name,Deployment Diagram,Name,Unresolved category,23,0.3709677419354839,62,L4,L14,Original label Name; meaning not established.
+ADLs,User Story,IDLs,User Story,Source matrix cell,6,0.0967741935483871,62,B5,B15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Formal Method,IDLs,Formal Method,Source matrix cell,1,0.016129032258064516,62,C5,C15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Use Case Model,IDLs,Use Case Model,Source matrix cell,8,0.12903225806451613,62,D5,D15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Class Diagram,IDLs,Class Diagram,Source matrix cell,6,0.0967741935483871,62,E5,E15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Activity Diagram,IDLs,Activity Diagram,Source matrix cell,6,0.0967741935483871,62,F5,F15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,BPMN,IDLs,BPMN,Source matrix cell,0,0,62,G5,G15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,State Machine Diagram,IDLs,State Machine Diagram,Source matrix cell,0,0,62,H5,H15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,E-R Diagram,IDLs,E-R Diagram,Source matrix cell,6,0.0967741935483871,62,I5,I15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,KAOS,IDLs,KAOS,Source matrix cell,0,0,62,J5,J15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Not generated,IDLs,Not generated,Non-generation category,23,0.3709677419354839,62,K5,K15,ADLs count label vs IDLs proportion label; positional alignment only.
+ADLs,Name,IDLs,Name,Unresolved category,30,0.4838709677419355,62,L5,L15,Original label Name; meaning not established. ADLs count label vs IDLs proportion label; positional alignment only.
+Communication Diagram,User Story,Communication Diagram,User Story,Source matrix cell,9,0.14516129032258066,62,B6,B16,
+Communication Diagram,Formal Method,Communication Diagram,Formal Method,Source matrix cell,5,0.08064516129032258,62,C6,C16,
+Communication Diagram,Use Case Model,Communication Diagram,Use Case Model,Source matrix cell,6,0.0967741935483871,62,D6,D16,
+Communication Diagram,Class Diagram,Communication Diagram,Class Diagram,Source matrix cell,2,0.03225806451612903,62,E6,E16,
+Communication Diagram,Activity Diagram,Communication Diagram,Activity Diagram,Source matrix cell,3,0.04838709677419355,62,F6,F16,
+Communication Diagram,BPMN,Communication Diagram,BPMN,Source matrix cell,0,0,62,G6,G16,
+Communication Diagram,State Machine Diagram,Communication Diagram,State Machine Diagram,Source matrix cell,8,0.12903225806451613,62,H6,H16,
+Communication Diagram,E-R Diagram,Communication Diagram,E-R Diagram,Source matrix cell,1,0.016129032258064516,62,I6,I16,
+Communication Diagram,KAOS,Communication Diagram,KAOS,Source matrix cell,0,0,62,J6,J16,
+Communication Diagram,Not generated,Communication Diagram,Not generated,Non-generation category,25,0.4032258064516129,62,K6,K16,
+Communication Diagram,Name,Communication Diagram,Name,Unresolved category,28,0.45161290322580644,62,L6,L16,Original label Name; meaning not established.
+Structure Chart,User Story,Structure Chart,User Story,Source matrix cell,9,0.14516129032258066,62,B7,B17,
+Structure Chart,Formal Method,Structure Chart,Formal Method,Source matrix cell,3,0.04838709677419355,62,C7,C17,
+Structure Chart,Use Case Model,Structure Chart,Use Case Model,Source matrix cell,1,0.016129032258064516,62,D7,D17,
+Structure Chart,Class Diagram,Structure Chart,Class Diagram,Source matrix cell,0,0,62,E7,E17,
+Structure Chart,Activity Diagram,Structure Chart,Activity Diagram,Source matrix cell,5,0.08064516129032258,62,F7,F17,
+Structure Chart,BPMN,Structure Chart,BPMN,Source matrix cell,0,0,62,G7,G17,
+Structure Chart,State Machine Diagram,Structure Chart,State Machine Diagram,Source matrix cell,0,0,62,H7,H17,
+Structure Chart,E-R Diagram,Structure Chart,E-R Diagram,Source matrix cell,3,0.04838709677419355,62,I7,I17,
+Structure Chart,KAOS,Structure Chart,KAOS,Source matrix cell,0,0,62,J7,J17,
+Structure Chart,Not generated,Structure Chart,Not generated,Non-generation category,25,0.4032258064516129,62,K7,K17,
+Structure Chart,Name,Structure Chart,Name,Unresolved category,25,0.4032258064516129,62,L7,L17,Original label Name; meaning not established.
+E-R Diagram,User Story,E-R Diagram,User Story,Source matrix cell,14,0.22580645161290322,62,B8,B18,
+E-R Diagram,Formal Method,E-R Diagram,Formal Method,Source matrix cell,4,0.06451612903225806,62,C8,C18,
+E-R Diagram,Use Case Model,E-R Diagram,Use Case Model,Source matrix cell,11,0.1774193548387097,62,D8,D18,
+E-R Diagram,Class Diagram,E-R Diagram,Class Diagram,Source matrix cell,9,0.14516129032258066,62,E8,E18,
+E-R Diagram,Activity Diagram,E-R Diagram,Activity Diagram,Source matrix cell,2,0.03225806451612903,62,F8,F18,
+E-R Diagram,BPMN,E-R Diagram,BPMN,Source matrix cell,2,0.03225806451612903,62,G8,G18,
+E-R Diagram,State Machine Diagram,E-R Diagram,State Machine Diagram,Source matrix cell,2,0.03225806451612903,62,H8,H18,
+E-R Diagram,E-R Diagram,E-R Diagram,E-R Diagram,Source matrix cell,11,0.1774193548387097,62,I8,I18,
+E-R Diagram,KAOS,E-R Diagram,KAOS,Source matrix cell,0,0,62,J8,J18,
+E-R Diagram,Not generated,E-R Diagram,Not generated,Non-generation category,16,0.25806451612903225,62,K8,K18,
+E-R Diagram,Name,E-R Diagram,Name,Unresolved category,16,0.25806451612903225,62,L8,L18,Original label Name; meaning not established.

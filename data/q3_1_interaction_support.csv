@@ -1,0 +1,12 @@
+response_option,series,count,reported_proportion,reference_base,source_sheet,count_cell,proportion_cell
+VORD,Retained support series,6,0.1,62,Stakeholder Interaction,D4,E4
+Observation,Retained support series,11,0.18,62,Stakeholder Interaction,D5,E5
+JAD,Retained support series,0,0,62,Stakeholder Interaction,D6,E6
+BSP,Retained support series,13,0.21,62,Stakeholder Interaction,D7,E7
+Brainstorming,Retained support series,41,0.66,62,Stakeholder Interaction,D8,E8
+BPMN,Retained support series,15,0.24,62,Stakeholder Interaction,D9,E9
+Questionnaire,Retained support series,37,0.6,62,Stakeholder Interaction,D10,E10
+Prototyping,Retained support series,41,0.66,62,Stakeholder Interaction,D11,E11
+Workshop,Retained support series,19,0.31,62,Stakeholder Interaction,D12,E12
+Storyboards,Retained support series,34,0.55,62,Stakeholder Interaction,D13,E13
+Interview,Retained support series,48,0.77,62,Stakeholder Interaction,D14,E14

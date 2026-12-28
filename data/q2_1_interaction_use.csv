@@ -1,0 +1,26 @@
+response_option,series,count,reported_proportion,reference_base,source_sheet,count_cell,proportion_cell
+VORD (Viewpoint-Oriented Requirements Definition),Retained main series,7,0.11,62,Models Used,B39,C39
+Observation,Retained main series,21,0.34,62,Models Used,B40,C40
+JAD (Joint Application Design),Retained main series,0,0,62,Models Used,B41,C41
+BSP (Business System Planning),Retained main series,2,0.03,62,Models Used,B42,C42
+Brainstorming,Retained main series,46,0.74,62,Models Used,B43,C43
+BPMN (Business Process Modeling Notation),Retained main series,11,0.18,62,Models Used,B44,C44
+Questionnaire,Retained main series,34,0.55,62,Models Used,B45,C45
+Prototyping,Retained main series,32,0.52,62,Models Used,B46,C46
+Workshop,Retained main series,9,0.15,62,Models Used,B47,C47
+Storyboards,Retained main series,16,0.26,62,Models Used,B48,C48
+SCRAM,Retained main series,16,0.26,62,Models Used,B49,C49
+Interview,Retained main series,48,0.77,62,Models Used,B50,C50
+The company does not participate in software requirements elicitation,Retained main series,2,0.03,62,Models Used,B51,C51
+Other,Retained main series,9,0.15,62,Models Used,B52,C52
+VORD,Alternate use series,3,0.11,27,Stakeholder Interaction,B4,C4
+Observation,Alternate use series,9,0.33,27,Stakeholder Interaction,B5,C5
+JAD,Alternate use series,0,0,27,Stakeholder Interaction,B6,C6
+BSP,Alternate use series,1,0.04,27,Stakeholder Interaction,B7,C7
+Brainstorming,Alternate use series,20,0.74,27,Stakeholder Interaction,B8,C8
+BPMN,Alternate use series,5,0.19,27,Stakeholder Interaction,B9,C9
+Questionnaire,Alternate use series,15,0.56,27,Stakeholder Interaction,B10,C10
+Prototyping,Alternate use series,14,0.52,27,Stakeholder Interaction,B11,C11
+Workshop,Alternate use series,4,0.15,27,Stakeholder Interaction,B12,C12
+Storyboards,Alternate use series,7,0.26,27,Stakeholder Interaction,B13,C13
+Interview,Alternate use series,21,0.78,27,Stakeholder Interaction,B14,C14

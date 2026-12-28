@@ -1,0 +1,13 @@
+artifact_code,dimension,no_opinion_count,rating_1_count,rating_2_count,rating_3_count,rating_4_count,rating_5_count,reported_artifact_label,reported_support_proportion,reported_moderate_proportion,reported_no_support_proportion,rating_count_cells,reported_group_cells
+ADLs,Description,34,0,2,15,9,2,,,,,B16:G16,
+ADLs,Understanding,32,2,6,11,2,9,,,,,L16:Q16,
+CD,Description,16,1,1,5,20,19,Class Diagram,0.8478260869565217,0.10869565217391304,0.043478260869565216,B17:G17,G43:I43
+CD,Understanding,16,1,1,5,20,19,Class Diagram,0.8478260869565217,0.10869565217391304,0.043478260869565216,L17:Q17,C43:E43
+DD,Description,24,1,2,6,20,9,Deployment Diagram,0.7631578947368421,0.15789473684210525,0.07894736842105263,B18:G18,G44:I44
+DD,Understanding,24,1,2,6,19,10,Deployment Diagram,0.7631578947368421,0.15789473684210525,0.07894736842105263,L18:Q18,C44:E44
+ERD,Description,15,1,4,12,14,16,E-R Diagram,0.6382978723404256,0.2553191489361702,0.10638297872340426,B19:G19,G45:I45
+ERD,Understanding,16,0,0,9,20,17,E-R Diagram,0.8043478260869565,0.1956521739130435,0,L19:Q19,C45:E45
+IDLs,Description,34,2,2,6,9,9,,,,,B20:G20,
+IDLs,Understanding,34,0,6,2,9,11,,,,,L20:Q20,
+SC,Description,32,0,6,13,5,6,,,,,B21:G21,
+SC,Understanding,32,2,6,6,11,5,,,,,L21:Q21,

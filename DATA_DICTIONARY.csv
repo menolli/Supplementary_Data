@@ -1,0 +1,128 @@
+file,field,type,definition
+q2_1_interaction_use.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_1_interaction_use.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_1_interaction_use.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_1_interaction_use.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_1_interaction_use.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_1_interaction_use.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_1_interaction_use.csv,count_cell,text,Cell address in the original source worksheet.
+q2_1_interaction_use.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_4_requirements_notation.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_4_requirements_notation.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_4_requirements_notation.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_4_requirements_notation.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_4_requirements_notation.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_4_requirements_notation.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_4_requirements_notation.csv,count_cell,text,Cell address in the original source worksheet.
+q2_4_requirements_notation.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_5_structural_notation.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_5_structural_notation.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_5_structural_notation.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_5_structural_notation.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_5_structural_notation.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_5_structural_notation.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_5_structural_notation.csv,count_cell,text,Cell address in the original source worksheet.
+q2_5_structural_notation.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_6_behavioral_notation.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_6_behavioral_notation.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_6_behavioral_notation.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_6_behavioral_notation.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_6_behavioral_notation.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_6_behavioral_notation.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_6_behavioral_notation.csv,count_cell,text,Cell address in the original source worksheet.
+q2_6_behavioral_notation.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_8_structural_transformations.csv,output_artifact_count_label,text,Row label in original count matrix.
+q2_8_structural_transformations.csv,input_artifact_count_label,text,Column label in original count matrix; blank if unlabeled.
+q2_8_structural_transformations.csv,output_artifact_proportion_label,text,Row label in original proportion matrix; may differ from count label.
+q2_8_structural_transformations.csv,input_artifact_proportion_label,text,Column label in original proportion matrix; line breaks normalized to spaces.
+q2_8_structural_transformations.csv,record_type,text,"Distinguishes artifact pairs, non-generation, unresolved categories and totals."
+q2_8_structural_transformations.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_8_structural_transformations.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_8_structural_transformations.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_8_structural_transformations.csv,count_cell,text,Cell address in the original source worksheet.
+q2_8_structural_transformations.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_8_structural_transformations.csv,note,text,Interpretation limit or discrepancy in the source.
+q2_9_behavioral_transformations.csv,output_artifact_count_label,text,Row label in original count matrix.
+q2_9_behavioral_transformations.csv,input_artifact_count_label,text,Column label in original count matrix; blank if unlabeled.
+q2_9_behavioral_transformations.csv,output_artifact_proportion_label,text,Row label in original proportion matrix; may differ from count label.
+q2_9_behavioral_transformations.csv,input_artifact_proportion_label,text,Column label in original proportion matrix; line breaks normalized to spaces.
+q2_9_behavioral_transformations.csv,record_type,text,"Distinguishes artifact pairs, non-generation, unresolved categories and totals."
+q2_9_behavioral_transformations.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_9_behavioral_transformations.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_9_behavioral_transformations.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_9_behavioral_transformations.csv,count_cell,text,Cell address in the original source worksheet.
+q2_9_behavioral_transformations.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_9_behavioral_transformations.csv,note,text,Interpretation limit or discrepancy in the source.
+q2_10_model_consultation.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_10_model_consultation.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_10_model_consultation.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_10_model_consultation.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_10_model_consultation.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_10_model_consultation.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_10_model_consultation.csv,count_cell,text,Cell address in the original source worksheet.
+q2_10_model_consultation.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_11_artifact_updates.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q2_11_artifact_updates.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q2_11_artifact_updates.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_11_artifact_updates.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_11_artifact_updates.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_11_artifact_updates.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q2_11_artifact_updates.csv,count_cell,text,Cell address in the original source worksheet.
+q2_11_artifact_updates.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q2_12_modeling_frequency.csv,development_phase,text,"Requirements, Design or Construction as labeled in workbook."
+q2_12_modeling_frequency.csv,frequency,text,"Original ordinal category: Always, In most cases, Often, Rarely, Never."
+q2_12_modeling_frequency.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q2_12_modeling_frequency.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q2_12_modeling_frequency.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q2_12_modeling_frequency.csv,count_cell,text,Cell address in the original source worksheet.
+q2_12_modeling_frequency.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q3_1_interaction_support.csv,response_option,text,Original response label from the workbook; spelling and questionnaire codes preserved.
+q3_1_interaction_support.csv,series,text,Identifies source series; alternate use is not comparable without provenance.
+q3_1_interaction_support.csv,count,integer,"Retained aggregate count or source summary, never a participant record."
+q3_1_interaction_support.csv,reported_proportion,decimal proportion (0–1),Numeric proportion as stored in original workbook (0–1); not recalculated. Blank means unavailable.
+q3_1_interaction_support.csv,reference_base,integer,Denominator compatible with the stored counts and proportions or specified by the revised manuscript; not independently validated. 61 and 27 are inferred.
+q3_1_interaction_support.csv,source_sheet,text,Original worksheet in source/Data_English.xlsx.
+q3_1_interaction_support.csv,count_cell,text,Cell address in the original source worksheet.
+q3_1_interaction_support.csv,proportion_cell,text,Cell address in the original source worksheet (blank if none).
+q3_2_requirements_support.csv,artifact_code,text,Abbreviated artifact label as stored in original ratings matrix.
+q3_2_requirements_support.csv,dimension,text,"Description or Understanding, as indicated in the original workbook."
+q3_2_requirements_support.csv,no_opinion_count,integer,Count for No opinion (N/A); excluded from grouped support denominator.
+q3_2_requirements_support.csv,rating_1_count,integer,Number of recorded rating 1 responses.
+q3_2_requirements_support.csv,rating_2_count,integer,Number of recorded rating 2 responses.
+q3_2_requirements_support.csv,rating_3_count,integer,Number of recorded rating 3 responses.
+q3_2_requirements_support.csv,rating_4_count,integer,Number of recorded rating 4 responses.
+q3_2_requirements_support.csv,rating_5_count,integer,Number of recorded rating 5 responses.
+q3_2_requirements_support.csv,reported_artifact_label,text,Full label from source grouped support block. Blank if this artifact is not present in that block.
+q3_2_requirements_support.csv,reported_support_proportion,decimal proportion (0–1),Stored proportion of ratings 4 and 5 among ratings 1–5; blank if no source group value.
+q3_2_requirements_support.csv,reported_moderate_proportion,decimal proportion (0–1),Stored proportion of rating 3 among ratings 1–5; blank if no source group value.
+q3_2_requirements_support.csv,reported_no_support_proportion,decimal proportion (0–1),Stored proportion of ratings 1 and 2 among ratings 1–5; blank if no source group value.
+q3_2_requirements_support.csv,rating_count_cells,text,"Range of six count cells from source, in order No opinion, rating 1–5."
+q3_2_requirements_support.csv,reported_group_cells,text,"Source range of stored proportions; order Support, Moderate support, No support."
+q3_3_structural_support.csv,artifact_code,text,Abbreviated artifact label as stored in original ratings matrix.
+q3_3_structural_support.csv,dimension,text,"Description or Understanding, as indicated in the original workbook."
+q3_3_structural_support.csv,no_opinion_count,integer,Count for No opinion (N/A); excluded from grouped support denominator.
+q3_3_structural_support.csv,rating_1_count,integer,Number of recorded rating 1 responses.
+q3_3_structural_support.csv,rating_2_count,integer,Number of recorded rating 2 responses.
+q3_3_structural_support.csv,rating_3_count,integer,Number of recorded rating 3 responses.
+q3_3_structural_support.csv,rating_4_count,integer,Number of recorded rating 4 responses.
+q3_3_structural_support.csv,rating_5_count,integer,Number of recorded rating 5 responses.
+q3_3_structural_support.csv,reported_artifact_label,text,Full label from source grouped support block. Blank if this artifact is not present in that block.
+q3_3_structural_support.csv,reported_support_proportion,decimal proportion (0–1),Stored proportion of ratings 4 and 5 among ratings 1–5; blank if no source group value.
+q3_3_structural_support.csv,reported_moderate_proportion,decimal proportion (0–1),Stored proportion of rating 3 among ratings 1–5; blank if no source group value.
+q3_3_structural_support.csv,reported_no_support_proportion,decimal proportion (0–1),Stored proportion of ratings 1 and 2 among ratings 1–5; blank if no source group value.
+q3_3_structural_support.csv,rating_count_cells,text,"Range of six count cells from source, in order No opinion, rating 1–5."
+q3_3_structural_support.csv,reported_group_cells,text,"Source range of stored proportions; order Support, Moderate support, No support."
+q3_4_behavioral_support.csv,artifact_code,text,Abbreviated artifact label as stored in original ratings matrix.
+q3_4_behavioral_support.csv,dimension,text,"Description or Understanding, as indicated in the original workbook."
+q3_4_behavioral_support.csv,no_opinion_count,integer,Count for No opinion (N/A); excluded from grouped support denominator.
+q3_4_behavioral_support.csv,rating_1_count,integer,Number of recorded rating 1 responses.
+q3_4_behavioral_support.csv,rating_2_count,integer,Number of recorded rating 2 responses.
+q3_4_behavioral_support.csv,rating_3_count,integer,Number of recorded rating 3 responses.
+q3_4_behavioral_support.csv,rating_4_count,integer,Number of recorded rating 4 responses.
+q3_4_behavioral_support.csv,rating_5_count,integer,Number of recorded rating 5 responses.
+q3_4_behavioral_support.csv,reported_artifact_label,text,Full label from source grouped support block. Blank if this artifact is not present in that block.
+q3_4_behavioral_support.csv,reported_support_proportion,decimal proportion (0–1),Stored proportion of ratings 4 and 5 among ratings 1–5; blank if no source group value.
+q3_4_behavioral_support.csv,reported_moderate_proportion,decimal proportion (0–1),Stored proportion of rating 3 among ratings 1–5; blank if no source group value.
+q3_4_behavioral_support.csv,reported_no_support_proportion,decimal proportion (0–1),Stored proportion of ratings 1 and 2 among ratings 1–5; blank if no source group value.
+q3_4_behavioral_support.csv,rating_count_cells,text,"Range of six count cells from source, in order No opinion, rating 1–5."
+q3_4_behavioral_support.csv,reported_group_cells,text,"Source range of stored proportions; order Support, Moderate support, No support."

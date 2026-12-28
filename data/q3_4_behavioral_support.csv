@@ -1,0 +1,15 @@
+artifact_code,dimension,no_opinion_count,rating_1_count,rating_2_count,rating_3_count,rating_4_count,rating_5_count,reported_artifact_label,reported_support_proportion,reported_moderate_proportion,reported_no_support_proportion,rating_count_cells,reported_group_cells
+Flowchart,Description,21,1,1,5,18,16,Flowcharts,0.8292682926829268,0.12195121951219512,0.04878048780487805,B25:G25,G46:I46
+Flowchart,Understanding,22,0,0,11,17,12,Flowcharts,0.725,0.275,0,L25:Q25,C46:E46
+AD,Description,11,0,0,10,24,17,Activity Diagram,0.803921568627451,0.19607843137254902,0,B26:G26,G47:I47
+AD,Understanding,11,0,0,10,23,18,Activity Diagram,0.803921568627451,0.19607843137254902,0,L26:Q26,C47:E47
+SD,Description,16,2,3,8,18,15,Sequence Diagram,0.717391304347826,0.17391304347826086,0.10869565217391304,B27:G27,G48:I48
+SD,Understanding,16,1,4,8,20,13,Sequence Diagram,0.717391304347826,0.17391304347826086,0.10869565217391304,L27:Q27,C48:E48
+Formal,Description,15,7,6,13,12,9,Formal Specification Language,0.44680851063829785,0.2765957446808511,0.2765957446808511,B28:G28,G49:I49
+Formal,Understanding,14,6,7,12,15,8,Formal Specification Language,0.4791666666666667,0.25,0.2708333333333333,L28:Q28,C49:E49
+SMD,Description,15,2,5,18,14,8,State Machine Diagram,0.46808510638297873,0.3829787234042553,0.14893617021276595,B29:G29,G50:I50
+SMD,Understanding,14,2,6,20,12,8,State Machine Diagram,0.4166666666666667,0.4166666666666667,0.16666666666666666,L29:Q29,C50:E50
+COD,Description,15,0,3,11,22,11,Communication Diagram,0.7021276595744681,0.23404255319148937,0.06382978723404255,B30:G30,G51:I51
+COD,Understanding,14,1,7,13,14,13,Communication Diagram,0.5625,0.2708333333333333,0.16666666666666666,L30:Q30,C51:E51
+PDLs,Description,32,0,5,13,6,6,,,,,B31:G31,
+PDLs,Understanding,34,2,5,9,6,6,,,,,L31:Q31,
